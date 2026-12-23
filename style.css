@@ -636,6 +636,40 @@ section {
   margin-bottom: 10px;
 }
 
+.sprite {
+  position: absolute;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+}
+
+.ico {
+  width: 20px;
+  height: 20px;
+  flex: 0 0 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.ico-sm {
+  width: 13px;
+  height: 13px;
+  flex-basis: 13px;
+}
+
+#about .card h3 {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+#about .card h3 .ico {
+  color: var(--copper);
+}
+
 .card p {
   font-size: 14.5px;
   color: #4b5560;
@@ -659,8 +693,8 @@ section {
 
 .skill-list li {
   display: flex;
-  align-items: baseline;
-  gap: 18px;
+  align-items: center;
+  gap: 14px;
   padding: 16px 0;
   border-bottom: 1px solid rgba(255, 255, 255, 0.09);
   font-family: var(--font-display);
@@ -668,6 +702,13 @@ section {
   font-weight: 600;
   letter-spacing: -0.02em;
   transition: color 0.2s, padding-left 0.25s var(--ease-out);
+}
+
+.skill-list .ico {
+  width: 22px;
+  height: 22px;
+  flex-basis: 22px;
+  color: var(--copper-bright);
 }
 
 .skill-list li:first-child {
@@ -719,7 +760,9 @@ section {
 }
 
 .tag {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
   padding: 3px 10px;
   margin-bottom: 8px;
   border-radius: var(--radius);
@@ -853,6 +896,18 @@ section {
   font-size: 13px;
   font-weight: 500;
   letter-spacing: 0.04em;
+  transition: background 0.2s, color 0.2s;
+}
+
+.ai-badge .ico {
+  width: 19px;
+  height: 19px;
+  flex-basis: 19px;
+}
+
+.ai-card:hover .ai-badge {
+  background: var(--copper-bright);
+  color: var(--ink);
 }
 
 .ai-card h3 {
@@ -1048,12 +1103,22 @@ a.contact-link:hover {
   gap: 0;
   padding: 0;
   overflow: hidden;
+  background: var(--graphite);
+  border-color: var(--graphite-3);
+  color: var(--paper);
+}
+
+.map-card:hover {
+  border-color: rgba(224, 133, 64, 0.42);
 }
 
 .map-wrap {
   position: relative;
-  height: 240px;
-  background: var(--paper-dim);
+  height: 260px;
+  background:
+    radial-gradient(circle at 50% 42%, rgba(196, 105, 46, 0.24), transparent 58%),
+    linear-gradient(160deg, var(--graphite-2), var(--graphite));
+  border-right: 1px solid var(--graphite-3);
 }
 
 .map-wrap canvas {
@@ -1066,11 +1131,12 @@ a.contact-link:hover {
 .map-marker {
   position: absolute;
   left: 50%;
-  top: 34%;
+  top: 28%;
   width: 12px;
   height: 12px;
   border-radius: 50%;
-  background: var(--copper);
+  background: var(--copper-bright);
+  box-shadow: 0 0 0 4px rgba(224, 133, 64, 0.16), 0 0 22px rgba(224, 133, 64, 0.6);
   transform: translate(-50%, -50%);
 }
 
@@ -1078,7 +1144,7 @@ a.contact-link:hover {
   position: absolute;
   inset: -8px;
   border-radius: 50%;
-  border: 1px solid var(--copper);
+  border: 1px solid rgba(224, 133, 64, 0.65);
   animation: pulse 2s ease-out infinite;
 }
 
@@ -1090,12 +1156,12 @@ a.contact-link:hover {
 .map-toast {
   position: absolute;
   left: 50%;
-  top: 34%;
+  top: 28%;
   transform: translate(-50%, calc(-100% - 16px));
   padding: 4px 10px;
   border-radius: var(--radius);
-  background: var(--ink);
-  color: var(--paper);
+  background: var(--paper);
+  color: var(--ink);
   font-family: var(--font-mono);
   font-size: 11px;
   letter-spacing: 0.08em;
@@ -1121,13 +1187,15 @@ a.contact-link:hover {
   gap: 8px;
   font-weight: 600;
   font-size: 14.5px;
+  color: var(--paper);
 }
 
 .live-dot {
   width: 8px;
   height: 8px;
   border-radius: 50%;
-  background: var(--copper);
+  background: var(--copper-bright);
+  box-shadow: 0 0 0 4px rgba(224, 133, 64, 0.14);
   flex: 0 0 8px;
   animation: pulseDot 1.6s ease-in-out infinite;
 }
@@ -1139,17 +1207,17 @@ a.contact-link:hover {
 .map-coords {
   font-family: var(--font-mono);
   font-size: 12px;
-  color: var(--steel);
+  color: var(--steel-light);
 }
 
 .map-clock {
   font-family: var(--font-mono);
   font-size: 12px;
-  color: var(--steel);
+  color: var(--steel-light);
 }
 
 .map-clock strong {
-  color: var(--ink);
+  color: var(--paper);
   font-weight: 500;
 }
 
@@ -1268,6 +1336,10 @@ a.contact-link:hover {
     min-height: 100svh;
   }
 
+  .hero h1 {
+    font-size: clamp(1.6rem, 8vw, 3rem);
+  }
+
   .scroll-cue {
     display: none;
   }
@@ -1282,7 +1354,10 @@ a.contact-link:hover {
   }
 
   .map-wrap {
-    min-height: 190px;
+    height: 220px;
+    min-height: 0;
+    border-right: 0;
+    border-bottom: 1px solid var(--graphite-3);
   }
 }
 
