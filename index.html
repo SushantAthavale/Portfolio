@@ -2,210 +2,672 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Portfolio</title>
-    <link rel="icon" href="https://img.freepik.com/free-photo/3d-illustration-cute-cartoon-boy-with-backpack-his-back_1142-40542.jpg?t=st=1721276480~exp=1721280080~hmac=96174d22fc79f51d55157100727332dfb2ea4cd3c46c69ef7e78a57f7ea6ab9a&w=740" type="image">
+    <meta name="description" content="Portfolio of Sushant Athavale — Graduate Trainee and developer." />
+    <title>Sushant Athavale — Portfolio</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%231b1e22'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='36' font-weight='700' fill='%23f3f1ec' text-anchor='middle'%3ES%3C/text%3E%3Ccircle cx='48' cy='45' r='4' fill='%23c4692e'/%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="style.css" />
+    <script>document.documentElement.classList.add("js");</script>
   </head>
-
-  <!-- style="
-      background-image: url(https://img.freepik.com/free-vector/hand-painted-watercolor-pastel-sky-background_23-2148902771.jpg?size=626&ext=jpg&ga=GA1.1.2008272138.1720695600&semt=sph);
-    " -->
-
   <body>
-    <div id="NavBar">
-     
-        <h1 id="name">Portfolio</h1>
-          <div id="button">
-             <a href="#Introduction" class="NS" style="margin-right: 50px; padding-right: 10px; padding-left: 10px;">Introduction</a>
-             <a href="#contact" class="NS" style="margin-right: 50px; padding-right: 10px; padding-left: 10px;">Contact </a>
-             <a href="#skill" class="NS" style="margin-right: 50px; padding-right: 10px; padding-left: 10px;">Skill </a>
-             <a href="#education" class="NS" style="margin-right: 50px; padding-right: 10px; padding-left: 10px;">Education</a>
-             <a href="#project" class="NS" style="margin-right: 50px; padding-right: 10px; padding-left: 10px;">Project</a>
-          </div>
-      
-    </div>
+    <a class="skip-link" href="#main">Skip to content</a>
 
-    
-    <section id="Introduction" style="padding-top: 12vh;">
-    <h2 class="sty" style="margin-top: 0px;">Introduction</h2>
-    <div id="Intro">
-      
-      <div id="para">
-
-        <p style=" margin-bottom: 0px; margin-top: 80px; font-size: 18px; font-family: Javanese Text;">Hello! This Is</p>
-        <p style=" margin-top:0px; margin-bottom: 0px; font-size: 40px; font-family: Copperplate Gothic Light;">sushant athavale</p>
-        <div id="dev">
-        <p style=" margin-top: 0px; font-size: 23px; font-family: Javanese Text;">And Im a</p>
-        <p style=" margin-top: 0px; margin-left: 6px; font-size: 28px; color:red; font-family: Segoe Script">Devloper</p>
-        </div>
-      </div>
-
-      <p style="text-align: left; margin-top: 0px; margin-left: 11px; grid-row-start: 2; margin-bottom: 10px;">
-       Lorem ipsum dolor sit amet consectetur adipisicing elit. Harum voluptates saepe, ratione recusandae nemo dolores velit accusamus, praesentium itaque sequi ab laborum minus rerum assumenda, facilis porro tempora sapiente consectetur?
-       Nulla in quibusdam earum pariatur ut libero accusantium asperiores cum! Temporibus animi eos eius odio, dolorem voluptate odit cupiditate fuga voluptates aperiam fugit suscipit eveniet officiis rem, molestiae, minus vitae.
-       Incidunt ut illum cum error at numquam odit inventore qui labore natus aut dolor delectus magnam nulla voluptatibus exercitationem provident ipsum sed deserunt culpa nihil minima, ipsa eos? Repellat, est.
-      </p>
-
-      <div id="profilephoto" style="height: 200px;">
-        <img
-          src="https://img.freepik.com/free-photo/3d-illustration-cute-cartoon-boy-with-backpack-his-back_1142-40542.jpg?t=st=1721276480~exp=1721280080~hmac=96174d22fc79f51d55157100727332dfb2ea4cd3c46c69ef7e78a57f7ea6ab9a&w=740"
-          style="height: 200px; border-radius:100%; margin-top: 50px;"
-          />
+    <div class="intro" id="intro" aria-hidden="true">
+      <div class="intro-inner">
+        <span class="intro-mono">SA</span>
+        <p class="intro-name">Sushant Athavale</p>
+        <p class="intro-role">Graduate Trainee · Developer</p>
+        <div class="intro-bar"><span></span></div>
+        <p class="intro-tag">Portfolio · 2026</p>
       </div>
     </div>
-  </section>
 
- 
-    
-   <section id="education" style="padding-top: 12vh;">
-      <h2 class="sty">Education</h2>
-
-    <!-- <div id="edu">
-      <div class="eduItem">
-        <p>Qualification</p>
-        <p>Passing Year</p>
-         <p>Marks</p>
+    <div class="offline" id="offline" role="alert" hidden>
+      <div class="offline-radar" aria-hidden="true">
+        <span></span><span></span><span></span>
+        <svg class="offline-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+          <path d="M2 8.8a15 15 0 0 1 20 0" />
+          <path d="M5.5 12.5a10 10 0 0 1 13 0" />
+          <path d="M9 16.2a5 5 0 0 1 6 0" />
+          <circle cx="12" cy="19.5" r="1" fill="currentColor" stroke="none" />
+          <path d="M3 3l18 18" />
+        </svg>
+      </div>
+      <p class="offline-title">Connection lost</p>
+      <p class="offline-status" id="offlineStatus">Trying to reconnect…</p>
     </div>
-    <div class="eduItem">
-        <p>Qualification</p>
-        <p>Passing Year</p>
-         <p>Marks</p>
-    </div><div class="eduItem">
-      <p>Qualification</p>
-      <p>Passing Year</p>
-       <p>Marks</p>
-  </div> -->
 
-    <!-- <div id="ssc">
-    <p>SSC</p>
-     <div class="mr">
-    <p>2017-18</p>
-    71%
-   </div>
-  </div>
+    <div class="vprogress" aria-hidden="true"><span id="vprogressBar"></span></div>
 
-  <div id="hsc">
-    <p>HSC</p>
-     
-    <p>2020-21</p>
-    65%
-   </div>
-  </div>
+    <header class="site-nav" id="siteNav">
+      <a class="logo" href="#hero" aria-label="Sushant Athavale — home">S<span>.</span></a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Toggle menu">
+        <span></span><span></span>
+      </button>
+      <nav class="nav-links" id="navLinks" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#ai">AI</a>
+        <a href="#guestbook">Guestbook</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
 
-  <div id="b-tech">
-    <p>B-Tech</p>
-     <div class="mr">
-    <p>2024-25</p>
-    
-   </div>
-  </div> -->
+    <main id="main">
+      <section class="hero dark" id="hero">
+        <div class="hero-grid" aria-hidden="true"></div>
+        <div class="glow glow-copper" aria-hidden="true"></div>
+        <div class="glow glow-steel" aria-hidden="true"></div>
+        <div class="container hero-inner">
+          <p class="kicker reveal">Welcome to my portfolio</p>
+          <h1 class="reveal">Sushant <em>Athavale</em></h1>
+          <p class="type-line reveal" aria-hidden="true">
+            <span id="typeText"></span><span class="caret"></span>
+          </p>
+          <span class="sr-only">Graduate Trainee and developer</span>
+          <p class="hero-intro reveal">
+            B.E. Computer Science graduate based in Kolhapur, India. I turn manual,
+            repetitive work into reliable web apps and automation with Python and SQL.
+          </p>
+          <div class="hero-actions reveal">
+            <a class="btn btn-solid" href="#projects">View my work</a>
+            <a class="btn btn-outline" href="#contact">Get in touch</a>
+          </div>
+          <div class="stats reveal">
+            <div class="stat">
+              <strong data-count="days">0</strong>
+              <span>Days learning</span>
+            </div>
+            <div class="stat">
+              <strong data-count="5">0</strong>
+              <span>Core technologies</span>
+            </div>
+            <div class="stat">
+              <strong>&infin;</strong>
+              <span>Curiosity</span>
+            </div>
+          </div>
+        </div>
+        <a class="scroll-cue" href="#about" aria-label="Scroll to About">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <path d="M12 4v16M6 14l6 6 6-6" />
+          </svg>
+        </a>
+      </section>
 
-       <div class="grid">
-         <div class="item">SSC</div>
-           <div class="item">
-               2018-19
-           <div>71%</div>
+      <section class="light" id="about">
+        <div class="container narrow">
+          <p class="eyebrow reveal">01 — About</p>
+          <h2 class="section-title reveal">A developer who likes <em>useful</em> things</h2>
+          <div class="about-grid">
+            <article class="card reveal">
+              <h3>Who I am</h3>
+              <p>
+                Sushant Prakash Athavale — a Computer Science engineer from Kolhapur, India.
+                I hold a B.E. in Computer Science &amp; Engineering and enjoy building
+                software that makes everyday work simpler.
+              </p>
+            </article>
+            <article class="card reveal">
+              <h3>What I do</h3>
+              <p>
+                I build web applications, automated email workflows and document-driven
+                tools using Python, HTML, CSS and SQL databases. Most of my work starts
+                with a messy manual process and ends as a clean, reliable tool.
+              </p>
+            </article>
+            <article class="card reveal">
+              <h3>Currently</h3>
+              <p>
+                Graduate Trainee at Caspro Metal Industries Pvt Ltd since July 2026,
+                working on supplier-master extraction, remittance advices and internal
+                automation.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="dark" id="skills">
+        <div class="container narrow">
+          <p class="eyebrow reveal">02 — Skills</p>
+          <h2 class="section-title reveal">Tools I work with</h2>
+          <ol class="skill-list">
+            <li class="reveal"><span>01</span>Python</li>
+            <li class="reveal"><span>02</span>HTML</li>
+            <li class="reveal"><span>03</span>CSS</li>
+            <li class="reveal"><span>04</span>SQL Server Express</li>
+            <li class="reveal"><span>05</span>SQLite</li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="light" id="experience">
+        <div class="container narrow">
+          <p class="eyebrow reveal">03 — Experience</p>
+          <h2 class="section-title reveal">Where I&rsquo;ve been</h2>
+          <div class="timeline">
+            <article class="timeline-item reveal">
+              <span class="tl-dot" aria-hidden="true"></span>
+              <span class="tag">Work</span>
+              <h3>Graduate Trainee</h3>
+              <p class="tl-place">Caspro Metal Industries Pvt Ltd · Jul 2026 — Present</p>
+              <p>
+                Building internal tools and automation: supplier-master extraction,
+                remittance advices and document-driven workflows.
+              </p>
+            </article>
+            <article class="timeline-item reveal">
+              <span class="tl-dot" aria-hidden="true"></span>
+              <span class="tag">Education</span>
+              <h3>B.E. Computer Science &amp; Engineering</h3>
+              <p class="tl-place">D. Y. Patil Technical Campus, Talsande — Kolhapur · 2022 — 2025</p>
+              <p>CGPA 7.21 / 10</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="dark" id="projects">
+        <div class="container">
+          <p class="eyebrow reveal">04 — Projects</p>
+          <h2 class="section-title reveal">Things I&rsquo;ve built</h2>
+          <div class="project-grid">
+            <article class="card project-card reveal">
+              <span class="proj-num">01</span>
+              <svg class="proj-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                <path d="M7 17L17 7M9 7h8v8" />
+              </svg>
+              <h3>Bus Pass</h3>
+              <p>Web application for managing bus passes — registrations, renewals and record keeping backed by Python, JavaScript and SQLite.</p>
+              <a class="proj-link" href="https://github.com/SushantAthavale/" target="_blank" rel="noopener noreferrer">View Project →</a>
+            </article>
+
+            <article class="card project-card reveal">
+              <span class="proj-num">02</span>
+              <svg class="proj-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                <path d="M7 17L17 7M9 7h8v8" />
+              </svg>
+              <h3>Face Detection</h3>
+              <p>Real-time face detection system that counts detected faces in a frame using computer-vision techniques in Python.</p>
+              <a class="proj-link" href="https://github.com/SushantAthavale/" target="_blank" rel="noopener noreferrer">View Project →</a>
+            </article>
+
+            <article class="card project-card reveal">
+              <span class="proj-num">03</span>
+              <svg class="proj-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                <path d="M7 17L17 7M9 7h8v8" />
+              </svg>
+              <h3>Auto Email</h3>
+              <p>Automated email workflow built for Kalangutkar Inspection Pvt. Ltd. — routine notifications are generated and sent without manual effort.</p>
+              <a class="proj-link" href="https://github.com/SushantAthavale/" target="_blank" rel="noopener noreferrer">View Project →</a>
+            </article>
+
+            <article class="card project-card reveal">
+              <span class="proj-num">04</span>
+              <svg class="proj-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                <path d="M7 17L17 7M9 7h8v8" />
+              </svg>
+              <h3>Remittance System</h3>
+              <p>Bulk payment-advice management — generates PDF remittance advices from a transaction ledger, groups them per party and emails each one on an automatic trigger.</p>
+              <a class="proj-link" href="https://github.com/SushantAthavale/" target="_blank" rel="noopener noreferrer">View Project →</a>
+            </article>
+
+            <article class="card project-card reveal">
+              <span class="proj-num">05</span>
+              <svg class="proj-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                <path d="M7 17L17 7M9 7h8v8" />
+              </svg>
+              <h3>Caspro DocAI</h3>
+              <p>AI supplier-master extraction — upload an invoice, GST certificate, bank-details letter or purchase order and Gemini auto-fills the supplier form for review, then saves it to SQLite.</p>
+              <a class="proj-link" href="https://github.com/SushantAthavale/" target="_blank" rel="noopener noreferrer">View Project →</a>
+            </article>
+
+            <article class="card project-card reveal">
+              <span class="proj-num">06</span>
+              <svg class="proj-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                <path d="M7 17L17 7M9 7h8v8" />
+              </svg>
+              <h3>AD Skipper</h3>
+              <p>Android app in Kotlin that detects and taps Skip, Ad and Sponsored controls through an Accessibility service, learning from its own skips. Runs fully offline with no internet permission.</p>
+              <a class="proj-link" href="https://github.com/SushantAthavale/AD-SKIPPER" target="_blank" rel="noopener noreferrer">View Project →</a>
+            </article>
+
+            <article class="card project-card reveal">
+              <span class="proj-num">07</span>
+              <svg class="proj-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                <path d="M7 17L17 7M9 7h8v8" />
+              </svg>
+              <h3>Relay</h3>
+              <p>Private Android call screening and auto-reply assistant in Kotlin — silences non-allowlisted calls at saved OpenStreetMap places or while riding, replies by SMS and triages responses on-device.</p>
+              <a class="proj-link" href="https://github.com/SushantAthavale/Relay" target="_blank" rel="noopener noreferrer">View Project →</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="light" id="ai">
+        <div class="container">
+          <p class="eyebrow reveal">05 — AI</p>
+          <h2 class="section-title reveal">AI tools I use</h2>
+          <div class="ai-grid">
+            <article class="card ai-card reveal">
+              <span class="ai-badge" aria-hidden="true">CH</span>
+              <h3>ChatGPT</h3>
+              <p>Conversational assistant for drafting, learning and debugging.</p>
+            </article>
+            <article class="card ai-card reveal">
+              <span class="ai-badge" aria-hidden="true">GE</span>
+              <h3>Gemini</h3>
+              <p>Google&rsquo;s AI assistant used for research, docs and extraction.</p>
+            </article>
+            <article class="card ai-card reveal">
+              <span class="ai-badge" aria-hidden="true">GH</span>
+              <h3>GitHub Copilot</h3>
+              <p>Inline code suggestions inside the editor.</p>
+            </article>
+            <article class="card ai-card reveal">
+              <span class="ai-badge" aria-hidden="true">DS</span>
+              <h3>DeepSeek</h3>
+              <p>Reasoning-focused assistant for code and analysis.</p>
+            </article>
+            <article class="card ai-card reveal">
+              <span class="ai-badge" aria-hidden="true">OC</span>
+              <h3>opencode</h3>
+              <p>Terminal-based AI coding agent.</p>
+            </article>
+            <article class="card ai-card reveal">
+              <span class="ai-badge" aria-hidden="true">CU</span>
+              <h3>Cursor</h3>
+              <p>AI-first editor for multi-file changes and refactors.</p>
+            </article>
+            <article class="card ai-card reveal">
+              <span class="ai-badge" aria-hidden="true">CO</span>
+              <h3>Codex</h3>
+              <p>AI coding assistant for generating and reviewing code.</p>
+            </article>
+            <article class="card ai-card reveal">
+              <span class="ai-badge" aria-hidden="true">PI</span>
+              <h3>Pieces</h3>
+              <p>AI-powered snippet and context manager.</p>
+            </article>
+            <article class="card ai-card reveal">
+              <span class="ai-badge" aria-hidden="true">FR</span>
+              <h3>FreeLLM</h3>
+              <p>Gateway for trying different language models.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="dark" id="guestbook">
+        <div class="container narrow">
+          <p class="eyebrow reveal">06 — Guestbook</p>
+          <h2 class="section-title reveal">Leave a note</h2>
+          <p class="section-intro reveal">
+            Say hello, share a thought or leave feedback. Notes are saved in your
+            browser only.
+          </p>
+          <form class="guest-form reveal" id="guestForm" novalidate>
+            <label for="guestName">Name</label>
+            <input id="guestName" name="name" type="text" maxlength="40" autocomplete="name" required />
+            <label for="guestNote">Note</label>
+            <textarea id="guestNote" name="note" rows="3" maxlength="280" required></textarea>
+            <input class="honeypot" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" />
+            <div class="guest-footer">
+              <p class="form-status" id="guestStatus" role="status" aria-live="polite"></p>
+              <button class="btn btn-solid" type="submit">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                  <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" />
+                </svg>
+                Sign the guestbook
+              </button>
+            </div>
+          </form>
+          <ul class="guest-feed" id="guestFeed" aria-live="polite"></ul>
+          <p class="guest-empty" id="guestEmpty">No notes yet — be the first to sign!</p>
+        </div>
+      </section>
+
+      <section class="light" id="contact">
+        <div class="container narrow">
+          <p class="eyebrow reveal">07 — Contact</p>
+          <h2 class="section-title reveal">Let&rsquo;s connect</h2>
+          <p class="section-intro reveal">
+            Open to conversations about development, automation and opportunities.
+          </p>
+
+          <div class="contact-links reveal">
+            <a class="contact-link" href="https://github.com/SushantAthavale/" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.15-1.11-1.46-1.11-1.46-.9-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.03a9.5 9.5 0 0 1 5 0c1.91-1.3 2.75-1.03 2.75-1.03.55 1.38.2 2.4.1 2.65.64.7 1.03 1.6 1.03 2.69 0 3.85-2.34 4.7-4.57 4.94.36.31.68.92.68 1.85v2.75c0 .26.18.58.69.48A10 10 0 0 0 12 2Z" />
+              </svg>
+              <span>GitHub</span>
+            </a>
+            <!-- ADD: email — replace this card with a mailto: link -->
+            <div class="contact-link is-placeholder">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                <rect x="3" y="5" width="18" height="14" rx="2" />
+                <path d="M3 7l9 6 9-6" />
+              </svg>
+              <span>Email — add address</span>
+            </div>
+            <!-- ADD: linkedin — replace this card with your LinkedIn URL -->
+            <div class="contact-link is-placeholder">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-.95 1.83-1.95 3.77-1.95 4.03 0 4.78 2.5 4.78 5.75V21h-4v-5.6c0-1.34-.03-3.06-1.9-3.06-1.9 0-2.2 1.46-2.2 2.96V21H9z" />
+              </svg>
+              <span>LinkedIn — add profile</span>
+            </div>
           </div>
 
-       <div class="item">HSC</div>
-          <div class="item">
-             2020-21
-          <div>65%</div>
-        </div>
-
-        <div class="item">Degree</div>
-      <div class="item">2025</div>
-    </div>
-  
-  </section>
-
-  <section id="skill" style="padding-top: 12vh;">
-    <h2 class="sty">Skills</h2>
-    <!-- <ul class="sI">
-        <li>C</li>
-        <li>C++</li>
-        <li>C#</li>
-        <li>Java</li>
-    </ul>
-
-    <ul class="sI">
-      <li>HTML</li>
-      <li>CSS</li>
-      <li>Python</li>
-      <li>JS</li>
-    </ul> -->
-
-    <div class="gskill">
-      <div class="itemgs">C</div>
-      <div class="itemgs">C++</div>
-      <div class="itemgs">C#</div>
-      <div class="itemgs">Java</div>
-      <div class="itemgs">HTML</div>
-      <div class="itemgs">CSS</div>
-      <div class="itemgs">JS</div>
-      <div class="itemgs">PYTHON</div>
-    </div>
-  </section>
-
-  <section id="project" style="padding-top: 12vh;">
-    <h2 class="sty">Project</h2>
-    <div id="info">
-        <p class="proinfo" style="text-align: left; margin-right: 15px; margin-left: 20px;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Cum reprehenderit voluptatem, quae corrupti repellat atque quod odio nesciunt itaque. Commodi, reprehenderit? Ratione ea fugiat numquam hic inventore. Eum, modi optio?
-        Labore optio, aut dolore quasi obcaecati inventore adipisci in fugiat eos quae porro quaerat delectus impedit aspernatur alias dolores omnis. Esse reprehenderit quidem magni ratione perferendis corrupti veniam at consequatur!
-        Molestias perspiciatis nesciunt magni explicabo amet eveniet ducimus, vel recusandae distinctio labore quae voluptate cupiditate necessitatibus nobis quasi inventore totam provident placeat voluptates esse itaque porro facere aliquam? Officiis, rem!</p>
-        <img id="proimage" src="https://img.freepik.com/free-vector/devops-team-abstract-concept-vector-illustration-software-development-team-member-agile-workflow-devops-team-model-it-teamwork-project-management-integrated-practice-abstract-metaphor_335657-2299.jpg?ga=GA1.1.353881420.1721261945&semt=sph" style="text-align: center; width: 300px; height: 200px; margin-right: 6px; margin-top: 10px; margin-left: 20px;" alt="project1"></img>
-    
-
-        <img id="proimage" src="https://img.freepik.com/free-vector/web-development-programmer-engineering-coding-website-augmented-reality-interface-screens-developer-project-engineer-programming-software-application-design-cartoon-illustration_107791-3863.jpg?ga=GA1.1.353881420.1721261945&semt=sph" style="text-align: center; width: 300px; height: 200px; margin-left: 6px; margin-top: 10px; margin-right: 20px;" alt="project2"></img>
-      <p class="proinfo" style="text-align: left; margin-left: 15px; margin-right: 20px;">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Vitae labore deleniti officiis libero iste accusantium dignissimos quas architecto? Maiores, culpa porro! Ipsa ratione, est reiciendis beatae voluptatum recusandae laborum accusantium!
-      Delectus alias autem ratione fuga enim natus officiis aut quis. Ipsam, iste blanditiis! Unde eveniet nulla eligendi temporibus recusandae amet et laborum enim autem consequatur cum id, dolore maiores aliquid.
-      Quae a architecto obcaecati nulla placeat et, voluptas perspiciatis veniam quas consectetur tempora doloremque similique nesciunt dicta! Aut, sunt nihil. Pariatur iure fugit deleniti esse in beatae eligendi, reprehenderit fugiat?</p>
-    </div>
-  </section>
-    
-    
-    <section id="contact">
-      
-        <div id="footer">
-        <h2 style="padding-top: 10px;
-         padding-bottom: 15px;
-         margin-bottom: 0px; text-align: center; font-family: Segoe UI;
-         font-weight: normal;">Contact</h2>
-
-      
-      <div id="footcenter">
-        <div class="fi">
-        <img src="https://img.freepik.com/free-photo/3d-illustration-cute-cartoon-boy-with-backpack-his-back_1142-40542.jpg?t=st=1721276480~exp=1721280080~hmac=96174d22fc79f51d55157100727332dfb2ea4cd3c46c69ef7e78a57f7ea6ab9a&w=740" style="margin-left: 2px; margin-bottom: 8px; border-radius: 100%;" height="40px">
-        <p style="margin-top: 0px; padding-bottom: 0px; margin-bottom: 0px; margin-left: 6px; padding-top: 10px;">
-          Sushant Prakash Athavale</p></img></div>
-
-        <div class="fi">
-        <img src="https://img.freepik.com/free-vector/location_53876-25530.jpg?ga=GA1.1.353881420.1721261945&semt=ais_user"  style="margin-left: 2px; margin-bottom: 8px; border-radius: 100%;"  height="40px">  
-         <p style="margin-top: 0px; padding-bottom: 0px; padding-top: 10px; margin-bottom: 0px; margin-left: 6px;">
-          Kolhapur, Maharastra, India</p><img></div>
-
-        <div class="fi">
-        <img src="https://img.freepik.com/free-psd/phone-icon-design_23-2151311652.jpg?ga=GA1.1.353881420.1721261945&semt=ais_user" style="margin-left: 2px; margin-bottom: 8px; border-radius: 100%;" height="40px">  
-        <p style="margin-top: 0px; padding-bottom: 0px; padding-top: 10px; margin-bottom: 0px; margin-left: 6px;">
-          sushantathavale830@gmail.com</p>
-        </div>
-      </div> 
-
-          <div id="footIcon">
-              <a href="https://www.instagram.com/x_venom_09_/" style="margin-left: 40vw;"><img src="https://img.freepik.com/free-psd/social-media-logo-design_23-2151299465.jpg?size=626&ext=jpg&ga=GA1.1.353881420.1721261945" id="footimg"   alt="instagram"></img></a>
-              <a href="https://www.linkedin.com/in/sushant-athavale-2b6502172?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"><img src="https://img.freepik.com/free-psd/social-media-logo-design_23-2151299455.jpg?ga=GA1.1.353881420.1721261945&semt=ais_user" id="footimg" style="margin-left: 2px;" alt="LinkedIn"></img></a>
-              <a href="https://github.com/SushantAthavale"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADgAAAA4CAMAAACfWMssAAAAZlBMVEX///8XFRUAAAATEREKBgYRDg7t7e2BgIA3NjbZ2dlTUlLq6urCwsKJiIjGxsb39/ebm5uPj492dXVwcHC5ubnMzMyqqqo+PT1OTU0lJCRYWFiysrIwLy/j4+NIR0d7e3tkY2MdGxs/J1iEAAAB9klEQVRIie2W23aDIBBFdUCNmqjUaDRGY/7/JztcvOFg0qeurtXzZIFNYWY4E8/71x9QXtWFEEVd5T+hevGAWQ/Rf4hVDUDgzwoAhuoDLEyA+5Y4NOE7rttjGu2OuSdQmBR8HXGjk0NydHPlAYdk6eIK0EEEtiUY6DBDQXO94k5eLAC/GJdJ5LgHgIi9QZExCbbLrgUySfmMygQ/xHKaF8XV6oJwVX+k6TQc6q+znq0JUN8MzvQ9KtC33c9cdURdiXZPD/ww5qYy+GBP5CaF4HgK6TRvP7PpKILmTFjn4C26AL3hIrPgYg3f1RWDm5PzErWC363hF3v3BCKdELsGHAdZSZglNPh0g5cjkI9usKRBn5E3WOmkDIz51nDC36TDVAhPrPHIHIQqf6XOLIjoccZdoL7LvsrDqRYdmZzsD3YGq+4eEGdRMrmQzmJLGkCA5u/Dbecs8W2yPyoG4PNSbR1gn8nm19Vnol1aCeEA8t3AoA+FFjnX8rjuQLRBoulIsoVNDKYX7rIcT/sRvtN8QEtsl+HH6h862h0WgYpaWqWr0fvcvuiASzVAeMcMQuPiPA/DDols+/0ehAN3wFrHpMiesdrcgGBXtyWhgr92FgUGbvubFLeYFgtk0NJ9aquObY6KZcje/ACYlZWr1nMusw+xf/2evgEGFBJqrqKT4AAAAABJRU5ErkJggg==" id="footimg" style="margin-left: 2px;" height="40px" alt="GitHub"></img></a>
-              <a href="https://www.facebook.com/sushant.athavale.37" style="margin-right: 40vw"><img src="https://img.freepik.com/free-psd/social-media-logo-design_23-2151299463.jpg?size=626&ext=jpg&ga=GA1.1.353881420.1721261945" id="footimg" style="margin-left: 2px;" alt="Facebook"></img></a>
+          <div class="map-card card reveal">
+            <div class="map-wrap" id="mapWrap" tabindex="0" aria-label="Stylised map marking Kolhapur, India">
+              <canvas id="mapCanvas"></canvas>
+              <span class="map-marker" aria-hidden="true"><span></span></span>
+              <span class="map-toast" id="mapToast" role="status" aria-live="polite">India</span>
+            </div>
+            <div class="map-info">
+              <p class="map-loc"><span class="live-dot" aria-hidden="true"></span>Kolhapur, Maharashtra, India</p>
+              <p class="map-coords">16.70°N · 74.24°E</p>
+              <p class="map-clock">IST <strong id="istClock">--:--:--</strong></p>
+            </div>
           </div>
-        </div> 
-        </section>  
-      
-    
-      <footer id="foot2">
-        <h6 style="text-align: center; margin-top: 0px; margin-bottom: 0px; font-weight: lighter;">&copy;2024 Sushant Athavale</h6>
-      </footer>
+        </div>
+      </section>
+    </main>
 
+    <footer class="dark site-footer">
+      <div class="container narrow footer-inner">
+        <p>&copy; 2026 Sushant Athavale — Built with HTML, CSS &amp; JavaScript.</p>
+        <p class="footer-hint">Scroll, or use arrow keys, to move between sections.</p>
+      </div>
+    </footer>
+
+    <script>
+      (function () {
+        var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+        var intro = document.getElementById("intro");
+        if (reduce) {
+          intro.remove();
+        } else {
+          window.addEventListener("load", function () {
+            setTimeout(function () {
+              intro.classList.add("done");
+              setTimeout(function () { intro.remove(); }, 900);
+            }, 1400);
+          });
+        }
+
+        var nav = document.getElementById("siteNav");
+        var toggle = document.getElementById("navToggle");
+        var links = document.getElementById("navLinks");
+
+        toggle.addEventListener("click", function () {
+          var open = nav.classList.toggle("open");
+          toggle.setAttribute("aria-expanded", String(open));
+        });
+
+        links.addEventListener("click", function (e) {
+          if (e.target.tagName === "A") {
+            nav.classList.remove("open");
+            toggle.setAttribute("aria-expanded", "false");
+          }
+        });
+
+        var bar = document.getElementById("vprogressBar");
+        function onScroll() {
+          var h = document.documentElement;
+          var max = h.scrollHeight - h.clientHeight;
+          bar.style.height = (max > 0 ? (h.scrollTop / max) * 100 : 0) + "%";
+          nav.classList.toggle("scrolled", h.scrollTop > 20);
+        }
+        window.addEventListener("scroll", onScroll, { passive: true });
+        onScroll();
+
+        var reveals = document.querySelectorAll(".reveal");
+        if (!reduce && "IntersectionObserver" in window) {
+          var ro = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                entry.target.classList.add("visible");
+                ro.unobserve(entry.target);
+              }
+            });
+          }, { threshold: 0.1, rootMargin: "0px 0px -40px 0px" });
+          reveals.forEach(function (el) { ro.observe(el); });
+        } else {
+          reveals.forEach(function (el) { el.classList.add("visible"); });
+        }
+
+        var sections = document.querySelectorAll("main section[id]");
+        var navAnchors = Array.prototype.slice.call(links.querySelectorAll("a"));
+        if ("IntersectionObserver" in window) {
+          var so = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                var id = "#" + entry.target.id;
+                navAnchors.forEach(function (a) {
+                  a.classList.toggle("active", a.getAttribute("href") === id);
+                });
+              }
+            });
+          }, { rootMargin: "-45% 0px -50% 0px" });
+          sections.forEach(function (s) { so.observe(s); });
+        }
+
+        var roles = ["Graduate Trainee", "Web Developer", "Automation Builder", "AI Prompt Engineer", "AI Explorer"];
+        var typeEl = document.getElementById("typeText");
+        if (reduce || !typeEl) {
+          if (typeEl) typeEl.textContent = roles[0];
+        } else {
+          var ri = 0, ci = 0, deleting = false;
+          (function type() {
+            var word = roles[ri];
+            typeEl.textContent = word.slice(0, ci);
+            if (!deleting && ci < word.length) {
+              ci++;
+              setTimeout(type, 70);
+            } else if (!deleting) {
+              deleting = true;
+              setTimeout(type, 1400);
+            } else if (ci > 0) {
+              ci--;
+              setTimeout(type, 35);
+            } else {
+              deleting = false;
+              ri = (ri + 1) % roles.length;
+              setTimeout(type, 250);
+            }
+          })();
+        }
+
+        var start = new Date(2022, 7, 1);
+        var days = Math.max(1, Math.floor((Date.now() - start.getTime()) / 86400000));
+        var counters = document.querySelectorAll("[data-count]");
+        if (reduce) {
+          counters.forEach(function (el) {
+            el.textContent = el.dataset.count === "days" ? String(days) : el.dataset.count;
+          });
+        } else {
+          counters.forEach(function (el) {
+            var target = el.dataset.count === "days" ? days : Number(el.dataset.count);
+            var t0 = null;
+            function tick(ts) {
+              if (!t0) t0 = ts;
+              var p = Math.min(1, (ts - t0) / 1100);
+              el.textContent = String(Math.round(target * (1 - Math.pow(1 - p, 3))));
+              if (p < 1) requestAnimationFrame(tick);
+            }
+            requestAnimationFrame(tick);
+          });
+        }
+
+        var offline = document.getElementById("offline");
+        var offlineStatus = document.getElementById("offlineStatus");
+        window.addEventListener("offline", function () {
+          offlineStatus.textContent = "Trying to reconnect…";
+          offline.hidden = false;
+        });
+        window.addEventListener("online", function () {
+          offlineStatus.textContent = "Back online";
+          setTimeout(function () { offline.hidden = true; }, 500);
+        });
+        if (!navigator.onLine) offline.hidden = false;
+
+        var clock = document.getElementById("istClock");
+        var timeFmt = new Intl.DateTimeFormat("en-GB", {
+          timeZone: "Asia/Kolkata",
+          hour: "2-digit",
+          minute: "2-digit",
+          second: "2-digit",
+          hour12: false
+        });
+        function tickClock() { clock.textContent = timeFmt.format(new Date()); }
+        tickClock();
+        setInterval(tickClock, 1000);
+
+        var mapWrap = document.getElementById("mapWrap");
+        var mapToast = document.getElementById("mapToast");
+        mapWrap.addEventListener("pointerenter", function () { mapToast.classList.add("show"); });
+        mapWrap.addEventListener("pointerleave", function () { mapToast.classList.remove("show"); });
+        mapWrap.addEventListener("focus", function () { mapToast.classList.add("show"); });
+        mapWrap.addEventListener("blur", function () { mapToast.classList.remove("show"); });
+
+        var canvas = document.getElementById("mapCanvas");
+        function drawMap() {
+          var dpr = window.devicePixelRatio || 1;
+          var w = mapWrap.clientWidth;
+          var h = mapWrap.clientHeight;
+          canvas.width = w * dpr;
+          canvas.height = h * dpr;
+          var ctx = canvas.getContext("2d");
+          ctx.scale(dpr, dpr);
+          ctx.clearRect(0, 0, w, h);
+          var cx = w / 2, cy = h / 2;
+          var r = Math.min(w, h) * 0.42;
+          var ox = cx, oy = cy;
+          ctx.fillStyle = "rgba(27, 30, 34, 0.28)";
+          for (var lat = -75; lat <= 75; lat += 8) {
+            var latR = lat * Math.PI / 180;
+            for (var lon = -180; lon <= 180; lon += 8) {
+              var lonR = lon * Math.PI / 180;
+              var x3 = Math.cos(latR) * Math.sin(lonR);
+              var y3 = Math.sin(latR);
+              var z3 = Math.cos(latR) * Math.cos(lonR);
+              if (z3 < 0) continue;
+              var tilt = -0.35;
+              var y2 = y3 * Math.cos(tilt) - z3 * Math.sin(tilt);
+              ctx.beginPath();
+              ctx.arc(ox + x3 * r, oy - y2 * r, 1.15, 0, Math.PI * 2);
+              ctx.fill();
+            }
+          }
+          ctx.strokeStyle = "rgba(196, 105, 46, 0.3)";
+          ctx.lineWidth = 1;
+          ctx.beginPath();
+          ctx.arc(ox, oy, r + 8, 0, Math.PI * 2);
+          ctx.stroke();
+        }
+        drawMap();
+        window.addEventListener("resize", drawMap);
+
+        var STORE = "sushant-portfolio-guestbook";
+        var guestForm = document.getElementById("guestForm");
+        var nameEl = document.getElementById("guestName");
+        var noteEl = document.getElementById("guestNote");
+        var statusEl = document.getElementById("guestStatus");
+        var feedEl = document.getElementById("guestFeed");
+        var emptyEl = document.getElementById("guestEmpty");
+        var tsFmt = new Intl.DateTimeFormat("en-IN", {
+          timeZone: "Asia/Kolkata",
+          day: "numeric",
+          month: "short",
+          year: "numeric",
+          hour: "2-digit",
+          minute: "2-digit"
+        });
+
+        function loadNotes() {
+          try {
+            var raw = localStorage.getItem(STORE);
+            var parsed = raw ? JSON.parse(raw) : [];
+            return Array.isArray(parsed) ? parsed.slice(0, 30) : [];
+          } catch (e) {
+            return [];
+          }
+        }
+
+        function saveNotes(notes) {
+          try { localStorage.setItem(STORE, JSON.stringify(notes)); } catch (e) {}
+        }
+
+        function renderNotes(notes) {
+          feedEl.innerHTML = "";
+          emptyEl.hidden = notes.length > 0;
+          notes.forEach(function (n, i) {
+            var li = document.createElement("li");
+            li.className = "guest-item";
+            if (!reduce) li.classList.add("enter");
+            var avatar = document.createElement("span");
+            avatar.className = "guest-avatar";
+            avatar.textContent = (String(n.name || "?").trim().charAt(0) || "?").toUpperCase();
+            var body = document.createElement("div");
+            var head = document.createElement("p");
+            head.className = "guest-head";
+            var who = document.createElement("strong");
+            who.textContent = String(n.name || "Anonymous").slice(0, 40);
+            var when = document.createElement("time");
+            when.textContent = tsFmt.format(new Date(n.ts || Date.now()));
+            head.appendChild(who);
+            head.appendChild(when);
+            var msg = document.createElement("p");
+            msg.className = "guest-msg";
+            msg.textContent = String(n.text || "").slice(0, 280);
+            body.appendChild(head);
+            body.appendChild(msg);
+            li.appendChild(avatar);
+            li.appendChild(body);
+            feedEl.appendChild(li);
+            if (!reduce) {
+              setTimeout(function () { li.classList.add("in"); }, 40 * i);
+            }
+          });
+        }
+
+        var notes = loadNotes();
+        renderNotes(notes);
+
+        guestForm.addEventListener("submit", function (e) {
+          e.preventDefault();
+          if (guestForm.elements.website.value) return;
+          var name = nameEl.value.trim();
+          var text = noteEl.value.trim();
+          if (name.length < 2) {
+            statusEl.textContent = "Please enter your name (at least 2 characters).";
+            nameEl.focus();
+            return;
+          }
+          if (text.length < 2) {
+            statusEl.textContent = "Please write a short note first.";
+            noteEl.focus();
+            return;
+          }
+          notes.unshift({ name: name.slice(0, 40), text: text.slice(0, 280), ts: Date.now() });
+          notes = notes.slice(0, 30);
+          saveNotes(notes);
+          renderNotes(notes);
+          guestForm.reset();
+          statusEl.textContent = "Thanks — your note was added.";
+          setTimeout(function () { statusEl.textContent = ""; }, 4000);
+        });
+      })();
+    </script>
   </body>
 </html>
