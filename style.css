@@ -12,7 +12,7 @@
   --ink: #1b1e22;
   --radius: 6px;
   --max-w: 1080px;
-  --narrow: 760px;
+  --narrow: 880px;
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
   --font-display: "Archivo", "Segoe UI", sans-serif;
   --font-body: "Inter", "Segoe UI", sans-serif;
@@ -27,7 +27,6 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-snap-type: y proximity;
   scroll-padding-top: 64px;
 }
 
@@ -115,7 +114,7 @@ button {
   place-items: center;
   background: var(--graphite);
   color: var(--paper);
-  transition: transform 0.7s var(--ease-out);
+  transition: transform 0.6s var(--ease-out);
 }
 
 .intro.done {
@@ -173,7 +172,7 @@ button {
   width: 100%;
   background: var(--copper-bright);
   transform-origin: left;
-  animation: introLoad 1.4s var(--ease-out) forwards;
+  animation: introLoad 0.95s var(--ease-out) forwards;
 }
 
 @keyframes introLoad {
@@ -259,8 +258,10 @@ button {
 .vprogress span {
   display: block;
   width: 100%;
-  height: 0;
+  height: 100%;
   background: var(--copper-bright);
+  transform: scaleY(0);
+  transform-origin: top;
 }
 
 .site-nav {
@@ -351,12 +352,10 @@ button {
 }
 
 section {
-  min-height: 100svh;
   display: flex;
   flex-direction: column;
   justify-content: center;
-  padding: clamp(88px, 12vh, 128px) 0;
-  scroll-snap-align: start;
+  padding: clamp(72px, 8vw, 104px) 0;
   position: relative;
 }
 
@@ -397,7 +396,7 @@ section {
 .section-title {
   font-size: clamp(1.9rem, 4.6vw, 3rem);
   font-weight: 800;
-  margin-bottom: clamp(28px, 5vh, 48px);
+  margin-bottom: clamp(24px, 3.2vw, 36px);
 }
 
 .section-intro {
@@ -409,7 +408,8 @@ section {
 .hero {
   overflow: hidden;
   align-items: center;
-  padding-top: 96px;
+  min-height: 100svh;
+  padding-top: 120px;
 }
 
 .hero-grid {
@@ -461,16 +461,17 @@ section {
 }
 
 .hero h1 {
-  font-size: clamp(3rem, 10vw, 6.5rem);
+  font-size: clamp(1.55rem, 6vw, 5.5rem);
   font-weight: 800;
-  letter-spacing: -0.055em;
+  letter-spacing: -0.045em;
   line-height: 0.98;
   margin-bottom: 20px;
+  text-transform: uppercase;
+  white-space: nowrap;
 }
 
 .hero h1 em {
   color: var(--copper-bright);
-  display: block;
 }
 
 .type-line {
@@ -1159,7 +1160,6 @@ a.contact-link:hover {
   min-height: 0;
   padding: 28px 0;
   border-top: 1px solid var(--graphite-3);
-  scroll-snap-align: end;
 }
 
 .footer-inner {
@@ -1203,7 +1203,6 @@ a.contact-link:hover {
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
-    scroll-snap-type: none;
   }
 
   .js .reveal {
@@ -1272,10 +1271,6 @@ a.contact-link:hover {
     min-height: 100svh;
   }
 
-  .hero h1 {
-    font-size: clamp(2.6rem, 14vw, 4rem);
-  }
-
   .scroll-cue {
     display: none;
   }
@@ -1334,9 +1329,10 @@ a.contact-link:hover {
 }
 
 @media (max-height: 560px) and (orientation: landscape) {
-  section {
+  section,
+  .hero {
     min-height: auto;
-    padding: 76px 0 48px;
+    padding: 72px 0 48px;
   }
 
   .scroll-cue {

@@ -81,7 +81,7 @@
           <div class="stats reveal">
             <div class="stat">
               <strong data-count="days">0</strong>
-              <span>Days learning</span>
+              <span>Experience days</span>
             </div>
             <div class="stat">
               <strong data-count="5">0</strong>
@@ -394,16 +394,6 @@
         var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
         var intro = document.getElementById("intro");
-        if (reduce) {
-          intro.remove();
-        } else {
-          window.addEventListener("load", function () {
-            setTimeout(function () {
-              intro.classList.add("done");
-              setTimeout(function () { intro.remove(); }, 900);
-            }, 1400);
-          });
-        }
 
         var nav = document.getElementById("siteNav");
         var toggle = document.getElementById("navToggle");
@@ -422,15 +412,24 @@
         });
 
         var bar = document.getElementById("vprogressBar");
-        function onScroll() {
+        var ticking = false;
+        function updateScroll() {
           var h = document.documentElement;
           var max = h.scrollHeight - h.clientHeight;
-          bar.style.height = (max > 0 ? (h.scrollTop / max) * 100 : 0) + "%";
+          var p = max > 0 ? Math.min(1, Math.max(0, h.scrollTop / max)) : 0;
+          bar.style.transform = "scaleY(" + p + ")";
           nav.classList.toggle("scrolled", h.scrollTop > 20);
+          ticking = false;
         }
-        window.addEventListener("scroll", onScroll, { passive: true });
-        onScroll();
+        window.addEventListener("scroll", function () {
+          if (!ticking) {
+            ticking = true;
+            requestAnimationFrame(updateScroll);
+          }
+        }, { passive: true });
+        updateScroll();
 
+        function startContent() {
         var reveals = document.querySelectorAll(".reveal");
         if (!reduce && "IntersectionObserver" in window) {
           var ro = new IntersectionObserver(function (entries) {
@@ -488,8 +487,8 @@
           })();
         }
 
-        var start = new Date(2022, 7, 1);
-        var days = Math.max(1, Math.floor((Date.now() - start.getTime()) / 86400000));
+        var start = new Date(2026, 6, 14);
+        var days = Math.max(1, Math.floor((Date.now() - start.getTime()) / 86400000) + 1);
         var counters = document.querySelectorAll("[data-count]");
         if (reduce) {
           counters.forEach(function (el) {
@@ -507,6 +506,20 @@
             }
             requestAnimationFrame(tick);
           });
+        }
+        }
+
+        if (reduce) {
+          if (intro) intro.remove();
+          startContent();
+        } else {
+          setTimeout(function () {
+            if (intro) {
+              intro.classList.add("done");
+              setTimeout(function () { if (intro) intro.remove(); }, 650);
+            }
+            startContent();
+          }, 900);
         }
 
         var offline = document.getElementById("offline");
