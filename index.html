@@ -254,7 +254,7 @@
       <section class="light" id="ai">
         <div class="container">
           <p class="eyebrow reveal">05 — AI</p>
-          <h2 class="section-title reveal">AI tools I use</h2>
+          <h2 class="section-title reveal">The AI platforms I actively use and follow</h2>
           <div class="ai-grid">
             <article class="card ai-card reveal">
               <span class="ai-badge" aria-hidden="true">CH</span>
@@ -421,6 +421,46 @@
           nav.classList.toggle("scrolled", h.scrollTop > 20);
           ticking = false;
         }
+        var wheelTarget = 0;
+        var wheelRaf = null;
+        function cancelWheel() {
+          if (wheelRaf) cancelAnimationFrame(wheelRaf);
+          wheelRaf = null;
+          wheelTarget = window.scrollY;
+        }
+        function stepWheel() {
+          var max = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
+          if (wheelTarget > max) wheelTarget = max;
+          var y = window.scrollY;
+          var step = (wheelTarget - y) * 0.18;
+          if (Math.abs(step) < 1) {
+            window.scrollTo({ top: wheelTarget, behavior: "instant" });
+            wheelRaf = null;
+            return;
+          }
+          window.scrollTo({ top: Math.round(y + step), behavior: "instant" });
+          wheelRaf = requestAnimationFrame(stepWheel);
+        }
+        if (!reduce && window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
+          window.addEventListener("wheel", function (e) {
+            if (e.ctrlKey) return;
+            e.preventDefault();
+            var unit = e.deltaMode === 1 ? 16 : e.deltaMode === 2 ? window.innerHeight : 1;
+            var max = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
+            if (!wheelRaf) wheelTarget = window.scrollY;
+            wheelTarget = Math.max(0, Math.min(max, wheelTarget + e.deltaY * unit));
+            if (!wheelRaf) {
+              wheelRaf = requestAnimationFrame(stepWheel);
+            }
+          }, { passive: false });
+        }
+        document.addEventListener("click", function (e) {
+          var a = e.target && e.target.closest ? e.target.closest('a[href^="#"]') : null;
+          if (a) cancelWheel();
+        });
+        window.addEventListener("keydown", function (e) {
+          if (/^(Arrow|Page|Home|End| |Spacebar)/.test(e.key)) cancelWheel();
+        });
         window.addEventListener("scroll", function () {
           if (!ticking) {
             ticking = true;
